@@ -3,37 +3,36 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>JourneyRist Lab | Laser Cutting & 3D Printing</title>
-    <meta name="description" content="Sebuah ruang eksperimen dan kreasi (Lab) yang berdedikasi untuk menemani perjalanan ide-ide kreatif Anda (Journey) dari sekadar imajinasi hingga terwujud menjadi karya nyata yang penuh cerita.">
+    <title>MAKORA | 3D Printing, Laser Cutting & Sticker UV</title>
+    <meta name="description" content="MAKORA adalah ruang kreasi dan fabrikasi presisi yang berdedikasi mewujudkan ide-ide kreatif Anda melalui 3D Printing, Laser Cutting, Sticker UV, dan Desain Teknik.">
     
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700;800&display=swap" rel="stylesheet">
     
     <!-- Phosphor Icons -->
     <script src="https://unpkg.com/@phosphor-icons/web"></script>
     
     <!-- Styles -->
-    <link rel="stylesheet" href="style.css?v=3">
+    <link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
     <!-- Navbar -->
     <nav id="navbar">
         <div class="nav-container">
-            <a href="#" class="logo">
-                <img src="logo.png" alt="Logo JourneyRist Lab" class="nav-logo-img">
-                JourneyRist <span class="highlight">Lab</span>
+            <a href="#hero" class="logo">
+                <img src="Logo Makora.png" alt="Logo MAKORA" class="nav-logo-img">
             </a>
             <div class="nav-links">
                 <div class="nav-indicator"></div>
                 <a href="#hero" class="active">Beranda</a>
-                <a href="#about">Tentang</a>
                 <a href="#services">Layanan</a>
                 <a href="#portfolio">Karya</a>
+                <a href="#about">Tentang</a>
                 <a href="#contact">Kontak</a>
             </div>
-            <button class="mobile-menu-btn">
+            <button class="mobile-menu-btn" aria-label="Menu">
                 <i class="ph ph-list"></i>
             </button>
         </div>
@@ -43,10 +42,406 @@
     <section id="hero">
         <div class="hero-bg-glow"></div>
         <div class="hero-content minimalist-hero">
-            <h1 class="brand-title">JourneyRist <span class="highlight">Lab</span></h1>
-            <p class="brand-slogan">Make it happen. Make it memorable.</p>
+            <img src="Logo Makora Hero.png" alt="MAKORA - Make It Happen. Make It Memorable" class="hero-logo-img">
             <div class="hero-cta">
-                <a href="#about" class="btn-primary">Mulai Eksplorasi <i class="ph ph-arrow-down"></i></a>
+                <a href="#services" class="btn-primary">Mulai Eksplorasi <i class="ph ph-arrow-down"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Open Project For?</h2>
+                <p>Layanan profesional kami dirancang untuk memenuhi kebutuhan kreasi Anda.</p>
+            </div>
+            
+            <div class="services-grid services-grid-4">
+                <!-- Service 1: 3D Printing -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="ph-duotone ph-cube"></i>
+                    </div>
+                    <h3>3D Printing FDM</h3>
+                    <p>Pembuatan prototipe dan produk fisik presisi dari model 3D digital menggunakan teknologi 3D Printing FDM berkualitas.</p>
+                </div>
+
+                <!-- Service 2: Laser Cutting -->
+                <div class="service-card">
+                    <div class="service-icon highlight-icon">
+                        <i class="ph-duotone ph-lightning"></i>
+                    </div>
+                    <h3>Laser Cutting CO₂</h3>
+                    <p>Pemotongan dan pengukiran (engraving) presisi pada berbagai material seperti kayu, akrilik, kulit, dan lainnya dengan mesin CO₂.</p>
+                </div>
+
+                <!-- Service 3: Sticker UV -->
+                <div class="service-card">
+                    <div class="service-icon highlight-icon">
+                        <i class="ph-duotone ph-sticker"></i>
+                    </div>
+                    <h3>Sticker UV</h3>
+                    <p>Cetak stiker UV timbul berdaya rekat tinggi, tahan air dan gores untuk branding tumbler, kemasan UMKM, kaca, dan merchandise.</p>
+                </div>
+
+                <!-- Service 4: Desain & Consulting -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="ph-duotone ph-compass-tool"></i>
+                    </div>
+                    <h3>Desain &amp; Consulting</h3>
+                    <p>Jasa perancangan desain 2D/3D CAD siap produksi dan konsultasi gambar teknik untuk mendukung realisasi ide Anda.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Karya Kami</h2>
+                <p>Beberapa proyek yang telah berhasil kami wujudkan bersama klien.</p>
+            </div>
+            
+            <!-- Portfolio Filters -->
+            <div class="portfolio-filters">
+                <button class="filter-btn active" data-filter="all">Semua</button>
+                <button class="filter-btn" data-filter="3d-printing">3D Printing</button>
+                <button class="filter-btn" data-filter="laser-cutting">Laser Cutting</button>
+                <button class="filter-btn" data-filter="sticker-uv">Sticker UV</button>
+                <button class="filter-btn" data-filter="design">Desain &amp; Edukasi</button>
+            </div>
+            
+            <div class="portfolio-grid">
+                <!-- 3D PRINTING -->
+                <!-- Miniatur Roket item -->
+                <div class="portfolio-item" data-category="3d-printing" onclick="openModal(['https://drive.google.com/thumbnail?id=1Nn5EiNlVbWLDwe6Bba_--xrfvggOH2VK&sz=w1200'])" style="cursor: pointer;">
+                    <div class="portfolio-img" style="padding: 0;">
+                        <img src="https://drive.google.com/thumbnail?id=1Nn5EiNlVbWLDwe6Bba_--xrfvggOH2VK&sz=w600" alt="Miniatur Roket" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="portfolio-info">
+                        <h4>Miniatur Roket</h4>
+                        <p>3D Printing FDM</p>
+                    </div>
+                </div>
+
+                <!-- Clicker Keychain item -->
+                <div class="portfolio-item" data-category="3d-printing" onclick="openModal(['https://drive.google.com/thumbnail?id=1-ljhMJ1Y5GbGurNIVfI-ugvZF28eu0zG&sz=w1200'])" style="cursor: pointer;">
+                    <div class="portfolio-img" style="padding: 0;">
+                        <img src="https://drive.google.com/thumbnail?id=1-ljhMJ1Y5GbGurNIVfI-ugvZF28eu0zG&sz=w600" alt="Clicker Keychain" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="portfolio-info">
+                        <h4>Clicker Keychain</h4>
+                        <p>3D Printing FDM</p>
+                    </div>
+                </div>
+
+                <!-- Holder Gantung Papan item -->
+                <div class="portfolio-item" data-category="3d-printing" onclick="openModal(['https://drive.google.com/thumbnail?id=1HZpI8REvtDi73NWcpm3Ag1F39e-gc1w0&sz=w1200'])" style="cursor: pointer;">
+                    <div class="portfolio-img" style="padding: 0;">
+                        <img src="https://drive.google.com/thumbnail?id=1HZpI8REvtDi73NWcpm3Ag1F39e-gc1w0&sz=w600" alt="Holder Gantung Papan" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="portfolio-info">
+                        <h4>Holder Gantung Papan</h4>
+                        <p>3D Printing FDM</p>
+                    </div>
+                </div>
+
+                <!-- Tempat Sampo item -->
+                <div class="portfolio-item" data-category="3d-printing" onclick="openModal(['https://drive.google.com/thumbnail?id=13w70fpvdykTJRsrKsvCMoPc6FfdWRYaQ&sz=w1200', 'https://drive.google.com/thumbnail?id=17o29PV3k5IYzPTsNXDUVYJCy6xajLJNw&sz=w1200', 'https://drive.google.com/thumbnail?id=1HamNZYA9A_TQ_VFGO9Ypw2b-HZQmbNDa&sz=w1200'])" style="cursor: pointer;">
+                    <div class="portfolio-img" style="padding: 0;">
+                        <img src="https://drive.google.com/thumbnail?id=13w70fpvdykTJRsrKsvCMoPc6FfdWRYaQ&sz=w600" alt="Tempat Sampo" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="portfolio-info">
+                        <h4>Tempat Sampo</h4>
+                        <p>3D Printing FDM</p>
+                    </div>
+                </div>
+
+                <!-- Keranjang item -->
+                <div class="portfolio-item" data-category="3d-printing" onclick="openModal(['https://drive.google.com/thumbnail?id=1Ida_RjB7UKAXizaytcLaPyYuU67b4FKh&sz=w1200', 'https://drive.google.com/thumbnail?id=1An7hs3MkPS2vxwHrMvVi6HtmNC-XqUj9&sz=w1200'])" style="cursor: pointer;">
+                    <div class="portfolio-img" style="padding: 0;">
+                        <img src="https://drive.google.com/thumbnail?id=1Ida_RjB7UKAXizaytcLaPyYuU67b4FKh&sz=w600" alt="Keranjang" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="portfolio-info">
+                        <h4>Keranjang</h4>
+                        <p>3D Printing FDM</p>
+                    </div>
+                </div>
+
+                <!-- Scraper item -->
+                <div class="portfolio-item" data-category="3d-printing" onclick="openModal(['https://drive.google.com/thumbnail?id=1aYqQQxJLlPRE6WBEm_U3BBiAqEurvccT&sz=w1200'])" style="cursor: pointer;">
+                    <div class="portfolio-img" style="padding: 0;">
+                        <img src="https://drive.google.com/thumbnail?id=1aYqQQxJLlPRE6WBEm_U3BBiAqEurvccT&sz=w600" alt="Scraper" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="portfolio-info">
+                        <h4>Scraper</h4>
+                        <p>3D Printing FDM</p>
+                    </div>
+                </div>
+
+                <!-- Screen Cover item -->
+                <div class="portfolio-item" data-category="3d-printing" onclick="openModal(['https://drive.google.com/thumbnail?id=1K3wjmMvmyZ6VUeDLTVN__T0WL-eYdJr2&sz=w1200', 'https://drive.google.com/thumbnail?id=1NFiX7ZH6ku6mgltt4xZqfAC8kpG-978Q&sz=w1200'])" style="cursor: pointer;">
+                    <div class="portfolio-img" style="padding: 0;">
+                        <img src="https://drive.google.com/thumbnail?id=1K3wjmMvmyZ6VUeDLTVN__T0WL-eYdJr2&sz=w600" alt="Screen Cover" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="portfolio-info">
+                        <h4>Screen Cover</h4>
+                        <p>3D Printing FDM</p>
+                    </div>
+                </div>
+
+                <!-- X Linier Rail Cleaning item -->
+                <div class="portfolio-item" data-category="3d-printing" onclick="openModal(['https://drive.google.com/thumbnail?id=1xjqWlX3wlVP__TZLYXIHBAkHxlNrT4ut&sz=w1200'])" style="cursor: pointer;">
+                    <div class="portfolio-img" style="padding: 0;">
+                        <img src="https://drive.google.com/thumbnail?id=1xjqWlX3wlVP__TZLYXIHBAkHxlNrT4ut&sz=w600" alt="X Linier Rail Cleaning" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="portfolio-info">
+                        <h4>X Linier Rail Cleaning</h4>
+                        <p>3D Printing FDM</p>
+                    </div>
+                </div>
+
+                <!-- Ganci Piala Dunia item -->
+                <div class="portfolio-item" data-category="3d-printing" onclick="openModal(['https://drive.google.com/thumbnail?id=1r8oyBdtYfQPClvnC8X-pXbkA5halTkBm&sz=w1200', 'https://drive.google.com/thumbnail?id=1nd_tHb7fkDXt2IwUbxlVwvfpqFs3kF_U&sz=w1200'])" style="cursor: pointer;">
+                    <div class="portfolio-img" style="padding: 0;">
+                        <img src="https://drive.google.com/thumbnail?id=1r8oyBdtYfQPClvnC8X-pXbkA5halTkBm&sz=w600" alt="Ganci Piala Dunia" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="portfolio-info">
+                        <h4>Ganci Piala Dunia</h4>
+                        <p>3D Printing FDM</p>
+                    </div>
+                </div>
+
+                <!-- Poop Deflektor item -->
+                <div class="portfolio-item" data-category="3d-printing" onclick="openModal(['https://drive.google.com/thumbnail?id=1MuaOZpF6CytDFekyA4LkEOiXkGpMk052&sz=w1200'])" style="cursor: pointer;">
+                    <div class="portfolio-img" style="padding: 0;">
+                        <img src="https://drive.google.com/thumbnail?id=1MuaOZpF6CytDFekyA4LkEOiXkGpMk052&sz=w600" alt="Poop Deflektor" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="portfolio-info">
+                        <h4>Poop Deflektor</h4>
+                        <p>3D Printing FDM</p>
+                    </div>
+                </div>
+
+                <!-- LASER CUTTING -->
+                <!-- Vandel Custom Akrilik 1 item -->
+                <div class="portfolio-item" data-category="laser-cutting" onclick="openModal(['https://drive.google.com/thumbnail?id=13ubYlFwW_M9zqI5mHYHoe5J61NSAQbyQ&sz=w1200'])" style="cursor: pointer;">
+                    <div class="portfolio-img" style="padding: 0;">
+                        <img src="https://drive.google.com/thumbnail?id=13ubYlFwW_M9zqI5mHYHoe5J61NSAQbyQ&sz=w600" alt="Vandel Custom Akrilik 1" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="portfolio-info">
+                        <h4>Vandel Custom Akrilik 1</h4>
+                        <p>Laser Cutting CO₂</p>
+                    </div>
+                </div>
+
+                <!-- Vandel Custom Akrilik 2 item -->
+                <div class="portfolio-item" data-category="laser-cutting" onclick="openModal(['https://drive.google.com/thumbnail?id=1abQBLXG24kbMmD24SP4M_UIIKtny835b&sz=w1200'])" style="cursor: pointer;">
+                    <div class="portfolio-img" style="padding: 0;">
+                        <img src="https://drive.google.com/thumbnail?id=1abQBLXG24kbMmD24SP4M_UIIKtny835b&sz=w600" alt="Vandel Custom Akrilik 2" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="portfolio-info">
+                        <h4>Vandel Custom Akrilik 2</h4>
+                        <p>Laser Cutting CO₂</p>
+                    </div>
+                </div>
+
+                <!-- Puzzle Custom item -->
+                <div class="portfolio-item" data-category="laser-cutting" onclick="openModal(['https://drive.google.com/thumbnail?id=1nt7_gC2MW1h1VOlNBlOytF2BQ8rEqXAm&sz=w1200'])" style="cursor: pointer;">
+                    <div class="portfolio-img" style="padding: 0;">
+                        <img src="https://drive.google.com/thumbnail?id=1nt7_gC2MW1h1VOlNBlOytF2BQ8rEqXAm&sz=w600" alt="Puzzle Custom" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="portfolio-info">
+                        <h4>Puzzle Custom</h4>
+                        <p>Laser Cutting CO₂</p>
+                    </div>
+                </div>
+
+                <!-- Ganci Custom item -->
+                <div class="portfolio-item" data-category="laser-cutting" onclick="openModal(['https://drive.google.com/thumbnail?id=1qsg2VRjQtOIFZC2A4byBeO58BASqhjrn&sz=w1200'])" style="cursor: pointer;">
+                    <div class="portfolio-img" style="padding: 0;">
+                        <img src="https://drive.google.com/thumbnail?id=1qsg2VRjQtOIFZC2A4byBeO58BASqhjrn&sz=w600" alt="Ganci Custom" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="portfolio-info">
+                        <h4>Ganci Custom</h4>
+                        <p>Laser Cutting CO₂</p>
+                    </div>
+                </div>
+
+                <!-- Ganci Custom Grafir item -->
+                <div class="portfolio-item" data-category="laser-cutting" onclick="openModal(['https://drive.google.com/thumbnail?id=12Tsx1tbPHnaTc_E7mvkl0PpUzUUIHAgk&sz=w1200'])" style="cursor: pointer;">
+                    <div class="portfolio-img" style="padding: 0;">
+                        <img src="https://drive.google.com/thumbnail?id=12Tsx1tbPHnaTc_E7mvkl0PpUzUUIHAgk&sz=w600" alt="Ganci Custom Grafir" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="portfolio-info">
+                        <h4>Ganci Custom Grafir</h4>
+                        <p>Laser Cutting CO₂</p>
+                    </div>
+                </div>
+
+                <!-- Ganci Grafir Laser item -->
+                <div class="portfolio-item" data-category="laser-cutting" onclick="openModal(['https://drive.google.com/thumbnail?id=1-dYIm2fKN1wvitWB1hjK_o92W62K6dnK&sz=w1200'])" style="cursor: pointer;">
+                    <div class="portfolio-img" style="padding: 0;">
+                        <img src="https://drive.google.com/thumbnail?id=1-dYIm2fKN1wvitWB1hjK_o92W62K6dnK&sz=w600" alt="Ganci Grafir Laser" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="portfolio-info">
+                        <h4>Ganci Grafir Laser</h4>
+                        <p>Laser Cutting CO₂</p>
+                    </div>
+                </div>
+
+                <!-- Cutting Triplek item -->
+                <div class="portfolio-item" data-category="laser-cutting" onclick="openModal(['https://drive.google.com/thumbnail?id=1kQoQVRWgxYT8u42OIcpYxaB9FPgokkXX&sz=w1200'])" style="cursor: pointer;">
+                    <div class="portfolio-img" style="padding: 0;">
+                        <img src="https://drive.google.com/thumbnail?id=1kQoQVRWgxYT8u42OIcpYxaB9FPgokkXX&sz=w600" alt="Cutting Triplek" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="portfolio-info">
+                        <h4>Cutting Triplek</h4>
+                        <p>Laser Cutting CO₂</p>
+                    </div>
+                </div>
+
+                <!-- Phone Holder item -->
+                <div class="portfolio-item" data-category="laser-cutting" onclick="openModal(['https://drive.google.com/thumbnail?id=1frDTFTh7bO6YqB9QERHCs-kO1LGacvTw&sz=w1200', 'https://drive.google.com/thumbnail?id=1VUwy4WJmlp-Oh8k9oBQALk5sXbofkmPk&sz=w1200'])" style="cursor: pointer;">
+                    <div class="portfolio-img" style="padding: 0;">
+                        <img src="https://drive.google.com/thumbnail?id=1frDTFTh7bO6YqB9QERHCs-kO1LGacvTw&sz=w600" alt="Phone Holder" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="portfolio-info">
+                        <h4>Phone Holder</h4>
+                        <p>Laser Cutting CO₂</p>
+                    </div>
+                </div>
+
+                <!-- STICKER UV (3x3 disusun sebaris vertikal per jenis produk) -->
+                <!-- Row 1: Bookmark 1 | Keychain Nama 1 | Trofi Custom -->
+                <div class="portfolio-item" data-category="sticker-uv" onclick="openModal(['https://drive.google.com/thumbnail?id=1wvOHYNEEjfCGggCpylnuDWAogk1PXalq&sz=w1200'])" style="cursor: pointer;">
+                    <div class="portfolio-img" style="padding: 0;">
+                        <img src="https://drive.google.com/thumbnail?id=1wvOHYNEEjfCGggCpylnuDWAogk1PXalq&sz=w600" alt="Bookmark Custom 1" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="portfolio-info">
+                        <h4>Bookmark Custom 1</h4>
+                        <p>Sticker UV</p>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="sticker-uv" onclick="openModal(['https://drive.google.com/thumbnail?id=1smFShuE8FDvp6gusVf_Xcda3MQ2YJ0C4&sz=w1200'])" style="cursor: pointer;">
+                    <div class="portfolio-img" style="padding: 0;">
+                        <img src="https://drive.google.com/thumbnail?id=1smFShuE8FDvp6gusVf_Xcda3MQ2YJ0C4&sz=w600" alt="Keychain Nama Custom 1" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="portfolio-info">
+                        <h4>Keychain Nama Custom 1</h4>
+                        <p>Sticker UV</p>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="sticker-uv" onclick="openModal(['https://drive.google.com/thumbnail?id=1smrXW9ie5MAX3OYaSPs7eVx6SVqeNuVJ&sz=w1200'])" style="cursor: pointer;">
+                    <div class="portfolio-img" style="padding: 0;">
+                        <img src="https://drive.google.com/thumbnail?id=1smrXW9ie5MAX3OYaSPs7eVx6SVqeNuVJ&sz=w600" alt="Trofi Custom" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="portfolio-info">
+                        <h4>Trofi Custom</h4>
+                        <p>Sticker UV</p>
+                    </div>
+                </div>
+
+                <!-- Row 2: Bookmark 2 | Keychain Nama 2 | Keychain Custom Animal -->
+                <div class="portfolio-item" data-category="sticker-uv" onclick="openModal(['https://drive.google.com/thumbnail?id=1ovlDcNbawslKajurBaMrk2UcrnWKvYjV&sz=w1200'])" style="cursor: pointer;">
+                    <div class="portfolio-img" style="padding: 0;">
+                        <img src="https://drive.google.com/thumbnail?id=1ovlDcNbawslKajurBaMrk2UcrnWKvYjV&sz=w600" alt="Bookmark Custom 2" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="portfolio-info">
+                        <h4>Bookmark Custom 2</h4>
+                        <p>Sticker UV</p>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="sticker-uv" onclick="openModal(['https://drive.google.com/thumbnail?id=1uUvzWOAjaLCCZKUNZFM5GFu6W2QiVAWg&sz=w1200'])" style="cursor: pointer;">
+                    <div class="portfolio-img" style="padding: 0;">
+                        <img src="https://drive.google.com/thumbnail?id=1uUvzWOAjaLCCZKUNZFM5GFu6W2QiVAWg&sz=w600" alt="Keychain Nama Custom 2" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="portfolio-info">
+                        <h4>Keychain Nama Custom 2</h4>
+                        <p>Sticker UV</p>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="sticker-uv" onclick="openModal(['https://drive.google.com/thumbnail?id=1bXlDSZZ7zdcrtVihNyGx0HGBNx0XEjxu&sz=w1200'])" style="cursor: pointer;">
+                    <div class="portfolio-img" style="padding: 0;">
+                        <img src="https://drive.google.com/thumbnail?id=1bXlDSZZ7zdcrtVihNyGx0HGBNx0XEjxu&sz=w600" alt="Keychain Custom Animal" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="portfolio-info">
+                        <h4>Keychain Custom Animal</h4>
+                        <p>Sticker UV</p>
+                    </div>
+                </div>
+
+                <!-- Row 3: Bookmark 3 | Keychain Nama 3 | Papan Nama -->
+                <div class="portfolio-item" data-category="sticker-uv" onclick="openModal(['https://drive.google.com/thumbnail?id=1DCciyhv9G-YHT0CeG9dFZo598raxzZYP&sz=w1200'])" style="cursor: pointer;">
+                    <div class="portfolio-img" style="padding: 0;">
+                        <img src="https://drive.google.com/thumbnail?id=1DCciyhv9G-YHT0CeG9dFZo598raxzZYP&sz=w600" alt="Bookmark Custom 3" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="portfolio-info">
+                        <h4>Bookmark Custom 3</h4>
+                        <p>Sticker UV</p>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="sticker-uv" onclick="openModal(['https://drive.google.com/thumbnail?id=1aI57GRdl6_SYGuB0WLWtDjpqRmunQ4Y4&sz=w1200'])" style="cursor: pointer;">
+                    <div class="portfolio-img" style="padding: 0;">
+                        <img src="https://drive.google.com/thumbnail?id=1aI57GRdl6_SYGuB0WLWtDjpqRmunQ4Y4&sz=w600" alt="Keychain Nama Custom 3" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="portfolio-info">
+                        <h4>Keychain Nama Custom 3</h4>
+                        <p>Sticker UV</p>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="sticker-uv" onclick="openModal(['https://drive.google.com/thumbnail?id=1QxPoniEBV3_d236NLUrv4V-0IqsUacvB&sz=w1200'])" style="cursor: pointer;">
+                    <div class="portfolio-img" style="padding: 0;">
+                        <img src="https://drive.google.com/thumbnail?id=1QxPoniEBV3_d236NLUrv4V-0IqsUacvB&sz=w600" alt="Papan Nama" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="portfolio-info">
+                        <h4>Papan Nama</h4>
+                        <p>Sticker UV</p>
+                    </div>
+                </div>
+
+                <!-- DESAIN & EDUKASI -->
+                <!-- Desain Injection Plastik item -->
+                <div class="portfolio-item" data-category="design" onclick="openModal(['https://drive.google.com/thumbnail?id=1x_QEtn3Kjy3I-visV-57yeR6w6VZ47-y&sz=w1200'])" style="cursor: pointer;">
+                    <div class="portfolio-img" style="padding: 0;">
+                        <img src="https://drive.google.com/thumbnail?id=1x_QEtn3Kjy3I-visV-57yeR6w6VZ47-y&sz=w600" alt="Desain Injection Plastik" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="portfolio-info">
+                        <h4>Desain Injection Plastik</h4>
+                        <p>Desain &amp; Edukasi</p>
+                    </div>
+                </div>
+
+                <!-- Desain Shredder Plastik item -->
+                <div class="portfolio-item" data-category="design" onclick="openModal(['https://drive.google.com/thumbnail?id=16wlaeBWoPVoRK_rCvGvGPQ0EHmGhYphz&sz=w1200'])" style="cursor: pointer;">
+                    <div class="portfolio-img" style="padding: 0;">
+                        <img src="https://drive.google.com/thumbnail?id=16wlaeBWoPVoRK_rCvGvGPQ0EHmGhYphz&sz=w600" alt="Desain Shredder Plastik" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="portfolio-info">
+                        <h4>Desain Shredder Plastik</h4>
+                        <p>Desain &amp; Edukasi</p>
+                    </div>
+                </div>
+
+                <!-- Desain Pemotong Kripik item -->
+                <div class="portfolio-item" data-category="design" onclick="openModal(['https://drive.google.com/thumbnail?id=1-tJRbXBEwDOQUPdr1kdIcz2rEtYpWjdx&sz=w1200'])" style="cursor: pointer;">
+                    <div class="portfolio-img" style="padding: 0;">
+                        <img src="https://drive.google.com/thumbnail?id=1-tJRbXBEwDOQUPdr1kdIcz2rEtYpWjdx&sz=w600" alt="Desain Pemotong Kripik" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="portfolio-info">
+                        <h4>Desain Pemotong Kripik</h4>
+                        <p>Desain &amp; Edukasi</p>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
@@ -62,30 +457,30 @@
                     <span class="section-tag">TENTANG KAMI</span>
                     <h2 style="white-space: nowrap;">Lebih Dari Sekadar Workshop.</h2>
                     <div class="divider"></div>
-                    <p><strong>JourneyRist Lab</strong> adalah sebuah ruang eksperimen dan kreasi (Lab) yang berdedikasi untuk menemani perjalanan ide-ide kreatif Anda (Journey) dari sekadar imajinasi hingga terwujud menjadi karya nyata yang penuh cerita.</p>
-                    <p>Kami menyatukan imajinasi Anda dengan keahlian teknis kami untuk menghasilkan produk yang tidak hanya presisi secara fungsional, tetapi juga memiliki nilai estetika tinggi dan berkesan.</p>
+                    <p><strong>MAKORA</strong> adalah ruang kreasi dan fabrikasi modern yang berdedikasi untuk menemani perjalanan ide-ide kreatif Anda dari sekadar imajinasi hingga terwujud menjadi karya nyata yang penuh cerita.</p>
+                    <p>Kami menyatukan imajinasi Anda dengan keahlian teknis kami melalui layanan 3D Printing, Laser Cutting, dan Sticker UV untuk menghasilkan produk yang tidak hanya presisi secara fungsional, tetapi juga memiliki nilai estetika tinggi dan berkesan.</p>
                     
                     <!-- Nested 2x2 Grid Features -->
                     <div class="about-nested-features">
                         <div class="glass-card spec-card unified-spec-card">
                             <i class="ph-duotone ph-palette"></i>
                             <h4>Desain Kustom</h4>
-                            <p>Permodelan 2D, 3D, & Edukasi.</p>
+                            <p>Permodelan 2D, 3D CAD, &amp; konsultasi desain.</p>
                         </div>
                         <div class="glass-card spec-card unified-spec-card">
                             <i class="ph-duotone ph-crosshair"></i>
                             <h4>Akurasi Tinggi</h4>
-                            <p>Hasil fabrikasi detail dan presisi.</p>
+                            <p>Hasil fabrikasi dan cetak detail serta presisi.</p>
                         </div>
                         <div class="glass-card spec-card unified-spec-card">
                             <i class="ph-duotone ph-shield-check"></i>
                             <h4>Material Pilihan</h4>
-                            <p>Kayu, akrilik, kulit, dan filamen berkualitas awet.</p>
+                            <p>Kayu, akrilik, kulit, filamen, dan stiker UV awet.</p>
                         </div>
                         <div class="glass-card spec-card unified-spec-card">
                             <i class="ph-duotone ph-cube"></i>
                             <h4>Teknologi Modern</h4>
-                            <p>Didukung oleh mesin Laser CO₂ & 3D Printer FDM.</p>
+                            <p>Didukung mesin 3D Printer FDM, Laser CO₂, &amp; UV Print.</p>
                         </div>
                     </div>
                 </div>
@@ -94,18 +489,16 @@
                 <div class="unified-founder">
                     <div class="founder-title-wrap">
                         <h3 class="founder-role">DEPARTEMEN</h3>
-                        <h2 class="founder-name">Riset & Development</h2>
+                        <h2 class="founder-name">Riset &amp; Development</h2>
                     </div>
                     
                     <blockquote class="founder-motto">
                         <span id="typing-quote">"Setiap karya hebat berawal dari sebuah ide. Hidupkan Ide, Wujudkan Mimpi!"</span>
                     </blockquote>
                     
-
-                    
                     <div class="founder-career-container" style="display: flex; flex-direction: column; gap: 2rem;">
                         <div class="founder-career">
-                            <h4>Experience & Certification</h4>
+                            <h4>Experience &amp; Certification</h4>
                             <ul>
                                 <li>
                                     <div class="career-dot"></div>
@@ -124,8 +517,8 @@
                                 <li>
                                     <div class="career-dot"></div>
                                     <div class="career-info">
-                                        <strong>Staff R&D</strong>
-                                        <span>Drafter, Programmer, & Operator CNC</span>
+                                        <strong>Staff R&amp;D</strong>
+                                        <span>Drafter, Programmer, &amp; Operator CNC</span>
                                     </div>
                                 </li>
                             </ul>
@@ -177,7 +570,7 @@
                         <img src="https://drive.google.com/thumbnail?id=1TohBh9qZZRa4RItYOqAEENOIM7OUWRXL&sz=w600" alt="Sertifikat GD&T" style="width: 100%; height: 100%; object-fit: contain;">
                     </div>
                     <div class="cert-caption unified-cert-caption">
-                        <strong>GD&T Certificate</strong>
+                        <strong>GD&amp;T Certificate</strong>
                         <span>Nanyang Technological University</span>
                     </div>
                 </a>
@@ -219,230 +612,6 @@
         </div>
     </section>
 
-    <!-- Services Section -->
-    <section id="services">
-        <div class="container">
-            <div class="section-header text-center">
-                <h2>Open Project For?</h2>
-                <p>Layanan profesional kami dirancang untuk memenuhi kebutuhan kreasi Anda.</p>
-            </div>
-            
-            <div class="services-grid">
-                <!-- Service 1 -->
-                <div class="service-card">
-                    <div class="service-icon">
-                        <i class="ph-duotone ph-cube"></i>
-                    </div>
-                    <h3>3D Printing FDM</h3>
-                    <p>Pembuatan prototipe dan produk fisik presisi dari model 3D digital menggunakan teknologi 3D Printing FDM berkualitas.</p>
-                </div>
-
-                <!-- Service 2 -->
-                <div class="service-card">
-                    <div class="service-icon highlight-icon">
-                        <i class="ph-duotone ph-graduation-cap"></i>
-                    </div>
-                    <h3>Education & Consulting</h3>
-                    <p>Konsultasi perancangan desain teknik dan edukasi gambar mesin untuk mendukung pengembangan skill teknik Anda.</p>
-                </div>
-
-                <!-- Service 3 -->
-                <div class="service-card">
-                    <div class="service-icon">
-                        <i class="ph-duotone ph-lightning"></i>
-                    </div>
-                    <h3>Laser Cutting CO₂</h3>
-                    <p>Pemotongan dan pengukiran (engraving) presisi pada berbagai material seperti kayu, akrilik, kulit, dan lainnya dengan mesin CO₂.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Portfolio Section -->
-    <section id="portfolio">
-        <div class="container">
-            <div class="section-header text-center">
-                <h2>Karya Kami</h2>
-                <p>Beberapa proyek yang telah berhasil kami wujudkan bersama klien.</p>
-            </div>
-            
-            <!-- Portfolio Filters -->
-            <div class="portfolio-filters">
-                <button class="filter-btn active" data-filter="all">Semua</button>
-                <button class="filter-btn" data-filter="3d-printing">3D Printing</button>
-                <button class="filter-btn" data-filter="laser-cutting">Laser Cutting</button>
-                <button class="filter-btn" data-filter="design">Desain & Edukasi</button>
-            </div>
-            
-            <div class="portfolio-grid">
-                <!-- Tempat Sampo item -->
-                <div class="portfolio-item" data-category="3d-printing" onclick="openModal(['https://drive.google.com/thumbnail?id=1pVnjo40dX9Rwop0xEtl-h_E02qR3pCUC&sz=w1200', 'https://drive.google.com/thumbnail?id=1wIQAw6JaoZGU7Wm5j0EN1lqOVu4eoRVk&sz=w1200', 'https://drive.google.com/thumbnail?id=1a3xrSTXbUJ-ZnrJjanVelintQkdg7Nor&sz=w1200'])" style="cursor: pointer;">
-                    <div class="portfolio-img" style="padding: 0;">
-                        <img src="https://drive.google.com/thumbnail?id=1pVnjo40dX9Rwop0xEtl-h_E02qR3pCUC&sz=w600" alt="Tempat Sampo" style="width: 100%; height: 100%; object-fit: cover;">
-                    </div>
-                    <div class="portfolio-info">
-                        <h4>Tempat Sampo</h4>
-                        <p>3D Printing FDM</p>
-                    </div>
-                </div>
-
-                <!-- Keranjang item -->
-                <div class="portfolio-item" data-category="3d-printing" onclick="openModal(['https://drive.google.com/thumbnail?id=1niIcjU1A-FUS9RGKnk8Dv2IA_PeS-DIA&sz=w1200', 'https://drive.google.com/thumbnail?id=14a3U7FfNlwoMA6_3lnB2Cs8ZRTllbLjG&sz=w1200'])" style="cursor: pointer;">
-                    <div class="portfolio-img" style="padding: 0;">
-                        <img src="https://drive.google.com/thumbnail?id=1niIcjU1A-FUS9RGKnk8Dv2IA_PeS-DIA&sz=w600" alt="Keranjang" style="width: 100%; height: 100%; object-fit: cover;">
-                    </div>
-                    <div class="portfolio-info">
-                        <h4>Keranjang</h4>
-                        <p>3D Printing FDM</p>
-                    </div>
-                </div>
-
-                <!-- Scraper item -->
-                <div class="portfolio-item" data-category="3d-printing" onclick="openModal(['https://drive.google.com/thumbnail?id=1KBRXEL4hxWd6qGQNnYRIZS0UTmTfRIaI&sz=w1200'])" style="cursor: pointer;">
-                    <div class="portfolio-img" style="padding: 0;">
-                        <img src="https://drive.google.com/thumbnail?id=1KBRXEL4hxWd6qGQNnYRIZS0UTmTfRIaI&sz=w600" alt="Scraper" style="width: 100%; height: 100%; object-fit: cover;">
-                    </div>
-                    <div class="portfolio-info">
-                        <h4>Scraper</h4>
-                        <p>3D Printing FDM</p>
-                    </div>
-                </div>
-
-                <!-- Screen Cover item -->
-                <div class="portfolio-item" data-category="3d-printing" onclick="openModal(['https://drive.google.com/thumbnail?id=1TGXZVXfoK2Ec2XRtkypkDsXn4thiLCQ7&sz=w1200', 'https://drive.google.com/thumbnail?id=1qaXenqggPSUs0Dk44u1NC88pHs2h8cnI&sz=w1200'])" style="cursor: pointer;">
-                    <div class="portfolio-img" style="padding: 0;">
-                        <img src="https://drive.google.com/thumbnail?id=1TGXZVXfoK2Ec2XRtkypkDsXn4thiLCQ7&sz=w600" alt="Screen Cover" style="width: 100%; height: 100%; object-fit: cover;">
-                    </div>
-                    <div class="portfolio-info">
-                        <h4>Screen Cover</h4>
-                        <p>3D Printing FDM</p>
-                    </div>
-                </div>
-
-                <!-- X Linier Rail Cleaning item -->
-                <div class="portfolio-item" data-category="3d-printing" onclick="openModal(['https://drive.google.com/thumbnail?id=1wTfZvzLHe2R-fjmO_NEyeR2oTWofv1m_&sz=w1200'])" style="cursor: pointer;">
-                    <div class="portfolio-img" style="padding: 0;">
-                        <img src="https://drive.google.com/thumbnail?id=1wTfZvzLHe2R-fjmO_NEyeR2oTWofv1m_&sz=w600" alt="X Linier Rail Cleaning" style="width: 100%; height: 100%; object-fit: cover;">
-                    </div>
-                    <div class="portfolio-info">
-                        <h4>X Linier Rail Cleaning</h4>
-                        <p>3D Printing FDM</p>
-                    </div>
-                </div>
-
-                <!-- Ganci Piala Dunia item -->
-                <div class="portfolio-item" data-category="3d-printing" onclick="openModal(['https://drive.google.com/thumbnail?id=1lHy9cAtXZ0EkjbekW2cx4RuqHPzKFXlE&sz=w1200'])" style="cursor: pointer;">
-                    <div class="portfolio-img" style="padding: 0;">
-                        <img src="https://drive.google.com/thumbnail?id=1lHy9cAtXZ0EkjbekW2cx4RuqHPzKFXlE&sz=w600" alt="Ganci Piala Dunia" style="width: 100%; height: 100%; object-fit: cover;">
-                    </div>
-                    <div class="portfolio-info">
-                        <h4>Ganci Piala Dunia</h4>
-                        <p>3D Printing FDM</p>
-                    </div>
-                </div>
-
-                <!-- Poop Deflektor item -->
-                <div class="portfolio-item" data-category="3d-printing" onclick="openModal(['https://drive.google.com/thumbnail?id=1_0J77PgctNXtNz9Y4tVg_oYPGaef3uvb&sz=w1200'])" style="cursor: pointer;">
-                    <div class="portfolio-img" style="padding: 0;">
-                        <img src="https://drive.google.com/thumbnail?id=1_0J77PgctNXtNz9Y4tVg_oYPGaef3uvb&sz=w600" alt="Poop Deflektor" style="width: 100%; height: 100%; object-fit: cover;">
-                    </div>
-                    <div class="portfolio-info">
-                        <h4>Poop Deflektor</h4>
-                        <p>3D Printing FDM</p>
-                    </div>
-                </div>
-
-                <!-- Ganci Custom item -->
-                <div class="portfolio-item" data-category="laser-cutting" onclick="openModal(['https://drive.google.com/thumbnail?id=1N88LwdRH6VGi9H92n69CMSzpwsZaRdl2&sz=w1200', 'https://drive.google.com/thumbnail?id=10X4LIwgoQ3mjgym2lG6foezhp3AEGMnQ&sz=w1200'])" style="cursor: pointer;">
-                    <div class="portfolio-img" style="padding: 0;">
-                        <img src="https://drive.google.com/thumbnail?id=1N88LwdRH6VGi9H92n69CMSzpwsZaRdl2&sz=w600" alt="Ganci Custom" style="width: 100%; height: 100%; object-fit: cover;">
-                    </div>
-                    <div class="portfolio-info">
-                        <h4>Ganci Custom</h4>
-                        <p>Laser Cutting CO₂</p>
-                    </div>
-                </div>
-
-                <!-- Custom Grafir Akrilik Emas item -->
-                <div class="portfolio-item" data-category="laser-cutting" onclick="openModal(['https://drive.google.com/thumbnail?id=1rKuW5TRVGAjmh6oDciz1ZhNWZG7dZ5cb&sz=w1200'])" style="cursor: pointer;">
-                    <div class="portfolio-img" style="padding: 0;">
-                        <img src="https://drive.google.com/thumbnail?id=1rKuW5TRVGAjmh6oDciz1ZhNWZG7dZ5cb&sz=w600" alt="Custom Grafir Akrilik Emas" style="width: 100%; height: 100%; object-fit: cover;">
-                    </div>
-                    <div class="portfolio-info">
-                        <h4>Custom Grafir Akrilik Emas</h4>
-                        <p>Laser Cutting CO₂</p>
-                    </div>
-                </div>
-
-                <!-- Custom Grafir Akrilik Transparan item -->
-                <div class="portfolio-item" data-category="laser-cutting" onclick="openModal(['https://drive.google.com/thumbnail?id=1xfmtmN-58rAYRfKwHtPpgQO0r2qFzwGY&sz=w1200'])" style="cursor: pointer;">
-                    <div class="portfolio-img" style="padding: 0;">
-                        <img src="https://drive.google.com/thumbnail?id=1xfmtmN-58rAYRfKwHtPpgQO0r2qFzwGY&sz=w600" alt="Custom Grafir Akrilik Transparan" style="width: 100%; height: 100%; object-fit: cover;">
-                    </div>
-                    <div class="portfolio-info">
-                        <h4>Custom Grafir Akrilik Transparan</h4>
-                        <p>Laser Cutting CO₂</p>
-                    </div>
-                </div>
-
-                <!-- Cutting Triplek item -->
-                <div class="portfolio-item" data-category="laser-cutting" onclick="openModal(['https://drive.google.com/thumbnail?id=1K1SKzllUA3f6yUvyAskg7n6VtmTfliT1&sz=w1200'])" style="cursor: pointer;">
-                    <div class="portfolio-img" style="padding: 0;">
-                        <img src="https://drive.google.com/thumbnail?id=1K1SKzllUA3f6yUvyAskg7n6VtmTfliT1&sz=w600" alt="Cutting Triplek" style="width: 100%; height: 100%; object-fit: cover;">
-                    </div>
-                    <div class="portfolio-info">
-                        <h4>Cutting Triplek</h4>
-                        <p>Laser Cutting CO₂</p>
-                    </div>
-                </div>
-
-                <!-- Phone Holder item -->
-                <div class="portfolio-item" data-category="laser-cutting" onclick="openModal(['https://drive.google.com/thumbnail?id=1nFHzzl80bQb1tLRmhtY4aluVDAbwWmAW&sz=w1200', 'https://drive.google.com/thumbnail?id=1feGiWxdseoq8eonOfFFpUvf9b7IFP_Fs&sz=w1200'])" style="cursor: pointer;">
-                    <div class="portfolio-img" style="padding: 0;">
-                        <img src="https://drive.google.com/thumbnail?id=1nFHzzl80bQb1tLRmhtY4aluVDAbwWmAW&sz=w600" alt="Phone Holder" style="width: 100%; height: 100%; object-fit: cover;">
-                    </div>
-                    <div class="portfolio-info">
-                        <h4>Phone Holder</h4>
-                        <p>Laser Cutting CO₂</p>
-                    </div>
-                </div>
-
-                <!-- Desain Injection Plastik item -->
-                <div class="portfolio-item" data-category="design" onclick="openModal(['https://drive.google.com/thumbnail?id=1xER341Z0af-kpIITcUAbOfuYlia7VC9S&sz=w1200'])" style="cursor: pointer;">
-                    <div class="portfolio-img" style="padding: 0;">
-                        <img src="https://drive.google.com/thumbnail?id=1xER341Z0af-kpIITcUAbOfuYlia7VC9S&sz=w600" alt="Desain Injection Plastik" style="width: 100%; height: 100%; object-fit: cover;">
-                    </div>
-                    <div class="portfolio-info">
-                        <h4>Desain Injection Plastik</h4>
-                        <p>Desain & Edukasi</p>
-                    </div>
-                </div>
-
-                <!-- Desain Sheredder Plastik item -->
-                <div class="portfolio-item" data-category="design" onclick="openModal(['https://drive.google.com/thumbnail?id=1N0R6-okXHostVZpb1m-3R4plNe88pPJF&sz=w1200'])" style="cursor: pointer;">
-                    <div class="portfolio-img" style="padding: 0;">
-                        <img src="https://drive.google.com/thumbnail?id=1N0R6-okXHostVZpb1m-3R4plNe88pPJF&sz=w600" alt="Desain Sheredder Plastik" style="width: 100%; height: 100%; object-fit: cover;">
-                    </div>
-                    <div class="portfolio-info">
-                        <h4>Desain Sheredder Plastik</h4>
-                        <p>Desain & Edukasi</p>
-                    </div>
-                </div>
-
-                <!-- Desain Pemotong Kripik item -->
-                <div class="portfolio-item" data-category="design" onclick="openModal(['https://drive.google.com/thumbnail?id=1USDVToHOAFOB5GMSPjaeGs6AYsOQ7hck&sz=w1200'])" style="cursor: pointer;">
-                    <div class="portfolio-img" style="padding: 0;">
-                        <img src="https://drive.google.com/thumbnail?id=1USDVToHOAFOB5GMSPjaeGs6AYsOQ7hck&sz=w600" alt="Desain Pemotong Kripik" style="width: 100%; height: 100%; object-fit: cover;">
-                    </div>
-                    <div class="portfolio-info">
-                        <h4>Desain Pemotong Kripik</h4>
-                        <p>Desain & Edukasi</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
     <!-- Contact/Footer -->
     <section id="contact" class="footer-contact">
         <div class="container">
@@ -462,12 +631,12 @@
                     </div>
                 </div>
                 <div class="contact-form">
-                    <form onsubmit="event.preventDefault(); const name=this.querySelector('input[type=text]').value; const msg=this.querySelector('textarea').value; window.open(`https://wa.me/6287788128381?text=Halo%20JourneyRist%20Lab,%20saya%20${encodeURIComponent(name)}:%20${encodeURIComponent(msg)}`, '_blank');">
+                    <form onsubmit="event.preventDefault(); const name=this.querySelector('input[type=text]').value; const msg=this.querySelector('textarea').value; window.open(`https://wa.me/6287788128381?text=Halo%20MAKORA,%20saya%20${encodeURIComponent(name)}:%20${encodeURIComponent(msg)}`, '_blank');">
                         <div class="form-group">
                             <input type="text" placeholder="Nama Anda" required>
                         </div>
                         <div class="form-group">
-                            <textarea placeholder="Ceritakan ide proyek Anda..." rows="4" required></textarea>
+                            <textarea placeholder="Ceritakan ide proyek Anda (3D Printing / Laser Cutting / Sticker UV)..." rows="4" required></textarea>
                         </div>
                         <button type="submit" class="btn-primary w-100 btn-whatsapp">Kirim Pesan <i class="ph-fill ph-whatsapp-logo"></i></button>
                     </form>
@@ -476,10 +645,9 @@
             
             <div class="footer-bottom">
                 <div class="footer-logo">
-                    <img src="logo.png" alt="Logo JourneyRist Lab" class="footer-logo-img">
-                    JourneyRist <span class="highlight">Lab</span>
+                    <img src="Logo Makora.png" alt="Logo MAKORA" class="footer-logo-img">
                 </div>
-                <p>&copy; 2026 JourneyRist Lab. Make it happen. Make it memorable.</p>
+                <p>&copy; 2026 MAKORA. Make it happen. Make it memorable.</p>
                 <div class="social-links">
                     <a href="#"><i class="ph ph-instagram-logo"></i></a>
                     <a href="#"><i class="ph ph-facebook-logo"></i></a>
@@ -493,13 +661,13 @@
     <div id="imageModal" class="modal">
         <span class="close-modal" onclick="closeModal()">&times;</span>
         <div class="modal-content">
-            <img id="modalImg" src="">
+            <img id="modalImg" src="" alt="Preview Karya">
             <a class="prev-modal" onclick="changeSlide(-1)">&#10094;</a>
             <a class="next-modal" onclick="changeSlide(1)">&#10095;</a>
         </div>
     </div>
 
     <!-- Scripts -->
-    <script src="script.js?v=2"></script>
+    <script src="script.js?v=3"></script>
 </body>
 </html>

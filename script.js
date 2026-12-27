@@ -29,19 +29,17 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Navbar scroll effect & active link detection
     window.addEventListener('scroll', () => {
-        // Navbar background effect
         if (window.scrollY > 50) {
             navbar.classList.add('scrolled');
         } else {
             navbar.classList.remove('scrolled');
         }
 
-        // Active link detection
         let current = '';
         sections.forEach(section => {
             const sectionTop = section.offsetTop;
             const sectionHeight = section.clientHeight;
-            if (pageYOffset >= (sectionTop - sectionHeight / 3)) {
+            if (window.pageYOffset >= (sectionTop - sectionHeight / 3)) {
                 current = section.getAttribute('id');
             }
         });
@@ -62,7 +60,6 @@ document.addEventListener('DOMContentLoaded', () => {
             const targetId = this.getAttribute('href');
             if (targetId === '#') return;
             
-            // If it's a nav link, update indicator immediately for better UX
             if (this.closest('.nav-links')) {
                 navLinks.forEach(link => link.classList.remove('active'));
                 this.classList.add('active');
@@ -82,15 +79,26 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
-    // Mobile menu toggle (simple alert for demo, can be expanded to real menu)
+    // Mobile menu toggle
     const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
-    if(mobileMenuBtn) {
+    if (mobileMenuBtn) {
         mobileMenuBtn.addEventListener('click', () => {
-            alert('Menu navigasi mobile diklik. (Dapat dikembangkan lebih lanjut)');
+            const navLinksEl = document.querySelector('.nav-links');
+            if (navLinksEl) {
+                const isShown = navLinksEl.style.display === 'flex';
+                navLinksEl.style.display = isShown ? '' : 'flex';
+                navLinksEl.style.flexDirection = isShown ? '' : 'column';
+                navLinksEl.style.position = isShown ? '' : 'absolute';
+                navLinksEl.style.top = isShown ? '' : '100%';
+                navLinksEl.style.left = isShown ? '' : '0';
+                navLinksEl.style.width = isShown ? '' : '100%';
+                navLinksEl.style.background = isShown ? '' : 'rgba(242, 242, 243, 0.98)';
+                navLinksEl.style.padding = isShown ? '' : '1rem 0';
+            }
         });
     }
 
-    // Typewriter Animation for Quotes (exactly like E-Portofolio)
+    // Typewriter Animation for Quotes
     const typeWriter = (element, text, speed = 50) => {
         let i = 0;
         let typing;
@@ -105,7 +113,6 @@ document.addEventListener('DOMContentLoaded', () => {
                     i++;
                 } else {
                     clearInterval(typing);
-                    // Wait 3 seconds then restart the flow
                     setTimeout(() => {
                         i = 0;
                         startTyping();
@@ -120,13 +127,12 @@ document.addEventListener('DOMContentLoaded', () => {
     const quoteElement = document.getElementById('typing-quote');
     if (quoteElement) {
         const text = quoteElement.innerText;
-        quoteElement.innerHTML = ''; // Clear initially
+        quoteElement.innerHTML = '';
         quoteElement.style.opacity = '0';
         
         const observer = new IntersectionObserver((entries) => {
             entries.forEach(entry => {
                 if (entry.isIntersecting) {
-                    // Delay slightly for better feel
                     setTimeout(() => {
                         typeWriter(quoteElement, text);
                     }, 500);
@@ -145,9 +151,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (filterBtns.length > 0 && portfolioItems.length > 0) {
         filterBtns.forEach(btn => {
             btn.addEventListener('click', () => {
-                // Remove active class from all buttons
                 filterBtns.forEach(b => b.classList.remove('active'));
-                // Add active class to clicked button
                 btn.classList.add('active');
 
                 const filterValue = btn.getAttribute('data-filter');
@@ -179,7 +183,6 @@ function openModal(images) {
         modal.style.display = "block";
     }
     
-    // Hide prev/next buttons if only 1 image
     document.querySelector('.prev-modal').style.display = images.length > 1 ? 'block' : 'none';
     document.querySelector('.next-modal').style.display = images.length > 1 ? 'block' : 'none';
 }
