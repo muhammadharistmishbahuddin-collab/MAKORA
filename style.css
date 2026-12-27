@@ -593,7 +593,7 @@ a {
     background: linear-gradient(145deg, var(--bg-card) 0%, rgba(242, 242, 243, 0.7) 100%);
     border: 1px solid rgba(24, 24, 27, 0.1);
     border-top: 1px solid rgba(24, 24, 27, 0.22);
-    padding: 3rem 1.85rem;
+    padding: 3rem 1.85rem 2.25rem;
     border-radius: 24px;
     transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
     position: relative;
@@ -615,6 +615,7 @@ a {
     background: radial-gradient(circle at top, rgba(24, 24, 27, 0.08), transparent 60%);
     opacity: 0;
     transition: var(--transition);
+    pointer-events: none;
 }
 
 .service-card:hover {
@@ -662,6 +663,228 @@ a {
     z-index: 1;
     font-size: 0.95rem;
     text-align: justify;
+    margin-bottom: 1.75rem;
+}
+
+.btn-pricelist {
+    margin-top: auto;
+    position: relative;
+    z-index: 1;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.45rem;
+    padding: 0.55rem 1.25rem;
+    border-radius: 50px;
+    background: rgba(24, 24, 27, 0.05);
+    border: 1px solid rgba(24, 24, 27, 0.2);
+    color: var(--text-primary);
+    font-family: var(--font-main);
+    font-size: 0.9rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.btn-pricelist:hover {
+    background: linear-gradient(135deg, var(--primary-color), var(--primary-end));
+    border-color: transparent;
+    color: #fff;
+    box-shadow: 0 4px 14px var(--primary-glow);
+    transform: translateY(-2px);
+}
+
+/* Pricelist Modal */
+.pricelist-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 2100;
+    background: rgba(17, 17, 19, 0.65);
+    backdrop-filter: blur(6px);
+    padding: 1.5rem;
+    align-items: center;
+    justify-content: center;
+    overflow-y: auto;
+}
+
+.pricelist-modal.open {
+    display: flex;
+}
+
+.pricelist-modal-card {
+    background: #FFFFFF;
+    border: var(--glass-border);
+    border-radius: 24px;
+    width: 100%;
+    max-width: 540px;
+    padding: 2rem;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.22);
+    animation: zoomIn 0.25s ease;
+    position: relative;
+}
+
+.pricelist-modal-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 1.25rem;
+}
+
+.pricelist-header-info {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.pricelist-modal-icon {
+    width: 52px;
+    height: 52px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, var(--primary-color), var(--primary-end));
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.75rem;
+    flex-shrink: 0;
+    box-shadow: 0 6px 16px var(--primary-glow);
+}
+
+.pricelist-badge {
+    display: block;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 1.8px;
+    color: var(--text-secondary);
+    margin-bottom: 0.15rem;
+}
+
+.pricelist-modal-header h3 {
+    font-size: 1.4rem;
+    color: var(--text-primary);
+}
+
+.pricelist-close {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    border: 1px solid rgba(24, 24, 27, 0.14);
+    background: rgba(24, 24, 27, 0.04);
+    color: var(--text-primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: var(--transition);
+    flex-shrink: 0;
+}
+
+.pricelist-close:hover {
+    background: var(--primary-color);
+    color: #fff;
+    border-color: var(--primary-color);
+}
+
+.pricelist-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1.25rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid rgba(24, 24, 27, 0.08);
+}
+
+.pricelist-tab {
+    padding: 0.35rem 0.9rem;
+    border-radius: 50px;
+    border: 1px solid rgba(24, 24, 27, 0.16);
+    background: transparent;
+    color: var(--text-secondary);
+    font-family: var(--font-main);
+    font-size: 0.85rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.pricelist-tab:hover {
+    border-color: var(--primary-color);
+    color: var(--text-primary);
+}
+
+.pricelist-tab.active {
+    background: linear-gradient(135deg, var(--primary-color), var(--primary-end));
+    color: #fff;
+    border-color: transparent;
+}
+
+.pricelist-modal-desc {
+    color: var(--text-secondary);
+    font-size: 0.94rem;
+    line-height: 1.55;
+    margin-bottom: 1.25rem;
+}
+
+.pricelist-modal-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
+    margin-bottom: 0;
+}
+
+.pricelist-modal-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.85rem 1rem;
+    background: var(--bg-dark);
+    border: 1px solid rgba(24, 24, 27, 0.08);
+    border-radius: 14px;
+}
+
+.pricelist-item-label {
+    color: var(--text-primary);
+    font-size: 0.95rem;
+    font-weight: 500;
+}
+
+.pricelist-item-price {
+    color: var(--text-primary);
+    font-size: 0.98rem;
+    font-weight: 700;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.pricelist-modal-note {
+    font-size: 0.86rem;
+    font-style: italic;
+    color: var(--text-secondary);
+    padding: 0.75rem 1rem;
+    border-left: 3px solid var(--primary-color);
+    background: rgba(24, 24, 27, 0.04);
+    border-radius: 0 10px 10px 0;
+    margin-top: 1.15rem;
+}
+
+.pricelist-modal-note:empty {
+    display: none;
+}
+
+@media (max-width: 576px) {
+    .pricelist-modal-card {
+        padding: 1.4rem;
+    }
+    .pricelist-modal-list li {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.25rem;
+    }
 }
 
 /* Portfolio Section */

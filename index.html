@@ -30,7 +30,7 @@
     <script src="https://unpkg.com/@phosphor-icons/web"></script>
     
     <!-- Styles -->
-    <link rel="stylesheet" href="style.css?v=4">
+    <link rel="stylesheet" href="style.css?v=8">
 </head>
 <body>
     <!-- Navbar -->
@@ -75,11 +75,14 @@
             <div class="services-grid services-grid-4">
                 <!-- Service 1: 3D Printing -->
                 <div class="service-card">
-                    <div class="service-icon">
+                    <div class="service-icon highlight-icon">
                         <i class="ph-duotone ph-cube"></i>
                     </div>
                     <h3>3D Printing FDM</h3>
                     <p>Pembuatan prototipe dan produk fisik presisi dari model 3D digital menggunakan teknologi 3D Printing FDM berkualitas.</p>
+                    <button type="button" class="btn-pricelist" onclick="openPricelistModal('3d-printing')">
+                        Lihat Harga <i class="ph ph-arrow-up-right"></i>
+                    </button>
                 </div>
 
                 <!-- Service 2: Laser Cutting -->
@@ -89,6 +92,9 @@
                     </div>
                     <h3>Laser Cutting CO₂</h3>
                     <p>Pemotongan dan pengukiran (engraving) presisi pada berbagai material seperti kayu, akrilik, kulit, dan lainnya dengan mesin CO₂.</p>
+                    <button type="button" class="btn-pricelist" onclick="openPricelistModal('laser-cutting')">
+                        Lihat Harga <i class="ph ph-arrow-up-right"></i>
+                    </button>
                 </div>
 
                 <!-- Service 3: Sticker UV -->
@@ -98,15 +104,21 @@
                     </div>
                     <h3>Sticker UV</h3>
                     <p>Cetak stiker UV timbul berdaya rekat tinggi, tahan air dan gores untuk branding tumbler, kemasan UMKM, kaca, dan merchandise.</p>
+                    <button type="button" class="btn-pricelist" onclick="openPricelistModal('sticker-uv')">
+                        Lihat Harga <i class="ph ph-arrow-up-right"></i>
+                    </button>
                 </div>
 
                 <!-- Service 4: Desain & Consulting -->
                 <div class="service-card">
-                    <div class="service-icon">
+                    <div class="service-icon highlight-icon">
                         <i class="ph-duotone ph-compass-tool"></i>
                     </div>
                     <h3>Desain &amp; Consulting</h3>
                     <p>Jasa perancangan desain 2D/3D CAD siap produksi dan konsultasi gambar teknik untuk mendukung realisasi ide Anda.</p>
+                    <button type="button" class="btn-pricelist" onclick="openPricelistModal('design')">
+                        Lihat Harga <i class="ph ph-arrow-up-right"></i>
+                    </button>
                 </div>
             </div>
         </div>
@@ -682,7 +694,40 @@
         </div>
     </div>
 
+    <!-- Pricelist Modal -->
+    <div id="pricelistModal" class="pricelist-modal" role="dialog" aria-modal="true" aria-labelledby="pricelistTitle">
+        <div class="pricelist-modal-card">
+            <div class="pricelist-modal-header">
+                <div class="pricelist-header-info">
+                    <div id="pricelistIcon" class="pricelist-modal-icon">
+                        <i class="ph-duotone ph-cube"></i>
+                    </div>
+                    <div>
+                        <span class="pricelist-badge">DAFTAR HARGA</span>
+                        <h3 id="pricelistTitle">3D Printing FDM</h3>
+                    </div>
+                </div>
+                <button type="button" class="pricelist-close" onclick="closePricelistModal()" aria-label="Tutup">
+                    <i class="ph ph-x"></i>
+                </button>
+            </div>
+
+            <div class="pricelist-tabs">
+                <button type="button" class="pricelist-tab" data-service="3d-printing" onclick="renderPricelist('3d-printing')">3D Printing</button>
+                <button type="button" class="pricelist-tab" data-service="laser-cutting" onclick="renderPricelist('laser-cutting')">Laser Cutting</button>
+                <button type="button" class="pricelist-tab" data-service="sticker-uv" onclick="renderPricelist('sticker-uv')">Sticker UV</button>
+                <button type="button" class="pricelist-tab" data-service="design" onclick="renderPricelist('design')">Desain</button>
+            </div>
+
+            <p id="pricelistDesc" class="pricelist-modal-desc"></p>
+
+            <ul id="pricelistItems" class="pricelist-modal-list"></ul>
+
+            <p id="pricelistNote" class="pricelist-modal-note"></p>
+        </div>
+    </div>
+
     <!-- Scripts -->
-    <script src="script.js?v=3"></script>
+    <script src="script.js?v=5"></script>
 </body>
 </html>

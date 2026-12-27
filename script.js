@@ -205,10 +205,105 @@ function changeSlide(n) {
     modalImg.src = currentImages[currentIndex];
 }
 
-// Close modal when clicking outside the image
-window.onclick = function(event) {
-    const modal = document.getElementById("imageModal");
-    if (event.target == modal) {
+// Close modal when clicking outside the content
+window.addEventListener('click', function(event) {
+    const imageModal = document.getElementById("imageModal");
+    if (event.target === imageModal) {
         closeModal();
+    }
+    const pricelistModal = document.getElementById("pricelistModal");
+    if (event.target === pricelistModal) {
+        closePricelistModal();
+    }
+});
+
+// Close modals on Escape key
+document.addEventListener('keydown', function(event) {
+    if (event.key === 'Escape') {
+        closeModal();
+        closePricelistModal();
+    }
+});
+
+// Pricelist Modal Logic
+const PRICELIST_DATA = {
+    '3d-printing': {
+        title: '3D Printing FDM',
+        icon: 'ph-duotone ph-cube',
+        desc: 'Pembuatan prototipe dan produk fisik presisi dari model 3D digital menggunakan teknologi 3D Printing FDM berkualitas.',
+        items: [
+            { label: 'Material PLA', price: 'Rp1.000 / gram' },
+            { label: 'Material PETG', price: 'Rp1.300 / gram' }
+        ],
+        note: ''
+    },
+    'laser-cutting': {
+        title: 'Laser Cutting CO₂',
+        icon: 'ph-duotone ph-lightning',
+        desc: 'Pemotongan dan pengukiran (engraving) presisi pada berbagai material seperti kayu, akrilik, kulit, dan lainnya dengan mesin CO₂.',
+        items: [
+            { label: 'Jasa Laser', price: 'Rp3.000 / menit' },
+            { label: 'Ganci Custom (25 cm²)', price: 'Rp6.500' },
+            { label: 'Bookmark Custom (15 × 3 × 0,2 cm)', price: 'Rp14.000' }
+        ],
+        note: 'Custom size? Langsung hubungi kontak kami.'
+    },
+    'sticker-uv': {
+        title: 'Sticker UV',
+        icon: 'ph-duotone ph-sticker',
+        desc: 'Cetak stiker UV timbul berdaya rekat tinggi, tahan air dan gores untuk branding tumbler, kemasan UMKM, kaca, dan merchandise.',
+        items: [
+            { label: 'Custom Sticker (19 × 15 cm)', price: 'Rp15.000' }
+        ],
+        note: 'Free desain (revisi 2×). Custom size? Langsung hubungi kontak kami.'
+    },
+    'design': {
+        title: 'Desain & Consulting',
+        icon: 'ph-duotone ph-compass-tool',
+        desc: 'Jasa perancangan desain 2D/3D CAD siap produksi dan konsultasi gambar teknik untuk mendukung realisasi ide Anda.',
+        items: [
+            { label: 'Desain 2D (Revisi 2×)', price: 'Mulai Rp10.000' },
+            { label: 'Desain 3D (Revisi 2×)', price: 'Mulai Rp20.000' }
+        ],
+        note: 'Siap membantu desain dari ide sampai jadi.'
+    }
+};
+
+function renderPricelist(serviceKey) {
+    const data = PRICELIST_DATA[serviceKey];
+    if (!data) return;
+
+    document.getElementById('pricelistTitle').textContent = data.title;
+    document.getElementById('pricelistIcon').innerHTML = `<i class="${data.icon}"></i>`;
+    document.getElementById('pricelistDesc').textContent = data.desc;
+
+    const listEl = document.getElementById('pricelistItems');
+    listEl.innerHTML = data.items.map(item => `
+        <li>
+            <span class="pricelist-item-label">${item.label}</span>
+            <span class="pricelist-item-price">${item.price}</span>
+        </li>
+    `).join('');
+
+    const noteEl = document.getElementById('pricelistNote');
+    noteEl.textContent = data.note || '';
+
+    document.querySelectorAll('.pricelist-tab').forEach(tab => {
+        tab.classList.toggle('active', tab.getAttribute('data-service') === serviceKey);
+    });
+}
+
+function openPricelistModal(serviceKey) {
+    renderPricelist(serviceKey);
+    const modal = document.getElementById('pricelistModal');
+    modal.classList.add('open');
+    document.body.style.overflow = 'hidden';
+}
+
+function closePricelistModal() {
+    const modal = document.getElementById('pricelistModal');
+    if (modal) {
+        modal.classList.remove('open');
+        document.body.style.overflow = '';
     }
 }
